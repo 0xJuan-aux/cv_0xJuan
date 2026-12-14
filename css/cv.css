@@ -398,6 +398,7 @@ svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width:
   body { font-size: 11pt; line-height: 1.45; color: #111; }
   .typed, .hero-role .mono { display: none; }
   .print-only { display: inline; }
+  p.print-only { display: block; margin-top: 4pt; font-size: 10pt; color: #0e7490; }
   .topbar, .scroll-progress, #hero-canvas, .hero-glow, .hero-grid, .scroll-hint, .marquee, .hero-cta, .cta-band, .footer, .section-num, .tl-more, .project-media, .hero-card .code, .hero-card-head, .lightbox { display: none !important; }
   .anim-in, .reveal, .skill { opacity: 1 !important; transform: none !important; animation: none !important; }
   .hero { min-height: 0; padding: 0 0 8mm; display: block; }
