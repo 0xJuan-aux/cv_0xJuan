@@ -11,6 +11,8 @@
     ]
   },
   "skills": [
+    "Integración de datos en tiempo real (WebSocket / TikTok LIVE)",
+    "Desarrollo asistido por IA (Claude)",
     "SQL Server y T-SQL",
     "Arquitectura y modelado de datos",
     "Business Intelligence (BI)",
@@ -194,6 +196,18 @@
   ],
   "certifications": [],
   "projects": [
+    {
+      "title": "TikTok LIVE + SQL Server + Claude + GitHub | Datos en tiempo real",
+      "description": "Integración de eventos de TikTok LIVE (chat, likes, audiencia y estado de la transmisión) capturados por WebSocket mediante TikFinity y cargados en una base SQL Server dedicada (DB_TIKTOK_BI) con ingesta incremental e idempotente: los reprocesos no duplican registros y cada tabla se valida contra el log original. Desarrollo asistido con Claude (IA) y versionado en GitHub, con pruebas de integridad, monitor de conexión y un videojuego interactivo para transmisiones en vivo (formato 9:16) que responde a los likes del público.",
+      "image": "assets/projects/11-tiktok-live-datos.svg",
+      "image_alt": "Ilustración multicolor sobre la integración de TikTok LIVE con SQL Server, Claude y GitHub"
+    },
+    {
+      "title": "ChatGPTBridge | Operación remota asistida por IA con GitHub",
+      "description": "Canal de trabajo entre asistentes de IA (Claude) y equipos locales que usa GitHub como cola auditable de solicitudes y resultados. Sincronizador que solo acepta avances fast-forward y no ejecuta contenido descargado sin autorización, supervisor de ejecución, resultados JSON trazables (más de 240 ejecuciones registradas) y bitácora técnica de avances. Se complementa con documentación de continuidad del proyecto y una app Android para consultar y publicar versiones de AtencionDigital por HTTPS.",
+      "image": "assets/projects/12-chatgptbridge-ia.svg",
+      "image_alt": "Ilustración multicolor sobre la operación remota asistida por IA con GitHub"
+    },
     {
       "title": "AtencionDigital | Plataforma empresarial modular",
       "description": "Diseño y desarrollo de un ecosistema en ASP.NET Core (.NET 10), SQL Server y Python que integra módulos de Cobranzas, Créditos y Atención Digital, con separación de responsabilidades, control de versiones y publicación en IIS.",
